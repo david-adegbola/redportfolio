@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Articles — David Adegbola</title>
+  <meta name="description" content="Technical writeups on embedded systems, AVR microcontrollers, and industrial IoT by David Adegbola." />
+  <meta property="og:title" content="Articles — David Adegbola" />
+  <meta property="og:description" content="Technical writeups on embedded systems, AVR microcontrollers, and industrial IoT. Written when something is genuinely interesting or confusing." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV — duplicate across pages -->
+  <nav>
+    <div class="container nav-inner">
+      <a href="index.html" class="nav-brand">
+        <span class="nav-name">David Adegbola</span>
+        <span class="nav-sub">Embedded Systems &amp; IoT — VAMK, Finland</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="articles.html" class="active">Articles</a></li>
+        <li><a href="career.html">Career</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+  <div class="nav-mobile" id="nav-mobile">
+    <a href="index.html">Home</a>
+    <a href="projects.html">Projects</a>
+    <a href="articles.html" class="active">Articles</a>
+    <a href="career.html">Career</a>
+    <a href="contact.html">Contact</a>
+  </div>
+  <!-- END NAV -->
+
+  <main>
+    <div class="container">
+
+      <div class="page-header">
+        <h1>Articles</h1>
+        <p>
+          Technical writeups from my learning. I write these when I hit something genuinely
+          interesting or confusing — the kind of thing I wish someone had explained clearly
+          when I was stuck.
+        </p>
+      </div>
+
+      <div class="article-list">
+
+        <!-- ── ARTICLE ENTRY TEMPLATE ───────────────────────────
+             Duplicate this block to add a new article.
+             ─────────────────────────────────────────────────── -->
+        <article class="article-entry">
+          <h2><a href="#">I2C on ATmega328P without Arduino — what the datasheet actually tells you</a></h2>
+          <div class="article-meta">
+            <span>2025-XX-XX</span>
+            <span>8 min read</span>
+          </div>
+          <p class="article-summary">
+            Most I2C tutorials tell you to call <code>Wire.begin()</code> and move on.
+            This is what's actually happening in the hardware registers underneath,
+            and why it matters when things break.
+          </p>
+        </article>
+        <!-- ── END ARTICLE ENTRY TEMPLATE ─────────────────────── -->
+
+      </div>
+
+    </div>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <p>David Adegbola &mdash; VAMK, Finland</p>
+      <p><a href="https://github.com/david-adegbola" target="_blank" rel="noopener">GitHub</a></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>David Adegbola — Embedded Systems & IoT</title>
+  <meta name="description" content="IT engineering student at VAMK, Finland. Building skills in embedded systems, AVR microcontrollers, and industrial IoT. Documenting everything in public." />
+  <meta property="og:title" content="David Adegbola — Embedded Systems & IoT" />
+  <meta property="og:description" content="IT engineering student at VAMK, Finland. Building skills in embedded systems, AVR microcontrollers, and industrial IoT." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV — duplicate across pages -->
+  <nav>
+    <div class="container nav-inner">
+      <a href="index.html" class="nav-brand">
+        <span class="nav-name">David Adegbola</span>
+        <span class="nav-sub">Embedded Systems &amp; IoT — VAMK, Finland</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="articles.html">Articles</a></li>
+        <li><a href="career.html">Career</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+  <div class="nav-mobile" id="nav-mobile">
+    <a href="index.html" class="active">Home</a>
+    <a href="projects.html">Projects</a>
+    <a href="articles.html">Articles</a>
+    <a href="career.html">Career</a>
+    <a href="contact.html">Contact</a>
+  </div>
+  <!-- END NAV -->
+
+  <main>
+    <div class="container">
+
+      <section class="bio">
+        <h1>Hello.</h1>
+        <p>
+          I'm an IT engineering student at VAMK in Finland, building skills in embedded systems
+          and industrial IoT from scratch. My focus is low-level C programming, AVR microcontrollers,
+          and wireless sensor networks. I'm documenting everything — the learning, the projects,
+          the mistakes — in public. Currently working toward a capstone project: a low-cost wireless
+          predictive maintenance node for rotating machinery, targeting the Finnish industrial sector.
+        </p>
+      </section>
+
+      <section class="cards" aria-label="Site sections">
+        <a href="projects.html" class="card">
+          <div class="card-title">
+            Projects
+            <span class="card-arrow">→</span>
+          </div>
+          <p class="card-desc">Hardware builds, simulations, and register-level experiments.</p>
+        </a>
+        <a href="articles.html" class="card">
+          <div class="card-title">
+            Articles
+            <span class="card-arrow">→</span>
+          </div>
+          <p class="card-desc">Technical writeups from when I hit something genuinely confusing.</p>
+        </a>
+        <a href="career.html" class="card">
+          <div class="card-title">
+            Career
+            <span class="card-arrow">→</span>
+          </div>
+          <p class="card-desc">A running log of what I'm doing and learning, updated regularly.</p>
+        </a>
+      </section>
+
+      <section class="learning">
+        <h2>Currently learning</h2>
+        <div class="code-block">
+          <div><span class="key">Phase      </span>  <span class="val">1 — Foundational C and Linux</span></div>
+          <div><span class="key">Hardware   </span>  <span class="val">ATmega328P, Raspberry Pi</span></div>
+          <div><span class="key">Simulator  </span>  <span class="val">Wokwi</span></div>
+          <div><span class="key">Status     </span>  <span class="status-active">In progress</span></div>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <p>David Adegbola &mdash; VAMK, Finland</p>
+      <p><a href="https://github.com/david-adegbola" target="_blank" rel="noopener">GitHub</a></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Career — David Adegbola</title>
+  <meta name="description" content="A running log of David Adegbola's journey into embedded systems and industrial IoT. Updated as things happen." />
+  <meta property="og:title" content="Career — David Adegbola" />
+  <meta property="og:description" content="A running log of the journey into embedded systems and industrial IoT. Updated as things happen." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV — duplicate across pages -->
+  <nav>
+    <div class="container nav-inner">
+      <a href="index.html" class="nav-brand">
+        <span class="nav-name">David Adegbola</span>
+        <span class="nav-sub">Embedded Systems &amp; IoT — VAMK, Finland</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="articles.html">Articles</a></li>
+        <li><a href="career.html" class="active">Career</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+  <div class="nav-mobile" id="nav-mobile">
+    <a href="index.html">Home</a>
+    <a href="projects.html">Projects</a>
+    <a href="articles.html">Articles</a>
+    <a href="career.html" class="active">Career</a>
+    <a href="contact.html">Contact</a>
+  </div>
+  <!-- END NAV -->
+
+  <main>
+    <div class="container">
+
+      <div class="page-header">
+        <h1>Career</h1>
+        <p>A running log of my journey into embedded systems and industrial IoT. Updated as things happen.</p>
+      </div>
+
+      <div class="career-log">
+
+        <!-- ── LOG ENTRIES — most recent first ───────────────────
+             Duplicate a .log-entry block to add a new entry.
+             Keep entries in reverse chronological order.
+             ─────────────────────────────────────────────────── -->
+
+        <div class="log-entry">
+          <div class="log-date">2025-03 — Week 3</div>
+          <p>
+            Spent most of this week inside the ATmega328P datasheet, specifically the GPIO and
+            timer sections. Configuring a blinking LED without touching any Arduino library felt
+            like a small victory, but the real work was understanding <em>why</em> I had to set
+            DDR before PORT — the ordering isn't arbitrary and the datasheet doesn't explain it
+            in one place, you have to piece it together. Wokwi saved me a lot of time here;
+            being able to simulate before touching physical hardware meant I could iterate fast
+            without worrying about frying anything. Still not fully comfortable reading register
+            tables — the bit-field notation trips me up every time.
+          </p>
+        </div>
+
+        <div class="log-entry">
+          <div class="log-date">2025-02 — Week 4</div>
+          <p>
+            Hit a wall with C pointers. I thought I understood them from tutorials, but the
+            moment I tried to do anything non-trivial — passing an array to a function and
+            modifying it in place — I started second-guessing everything. Went back to basics
+            with K&amp;R Chapter 5 and worked through the exercises manually, on paper, before
+            touching the compiler. The gap between "I can read this code" and "I can write this
+            code" is bigger than I expected. Also set up a proper Linux development environment
+            on Raspberry Pi this week; AVR-GCC and avrdude are now installed and the toolchain
+            works end-to-end. First compile from the Pi to a real ATmega328P is next.
+          </p>
+        </div>
+
+        <div class="log-entry">
+          <div class="log-date">2025-02 — Week 1</div>
+          <p>
+            Started properly. Decided the right starting point is bare-metal C on AVR, not
+            Arduino, not MicroPython. If I'm going to understand industrial embedded systems,
+            I need to know what's happening at the register level. Set up Wokwi for simulation
+            and picked the ATmega328P as the primary learning target — close enough to the
+            real-world Arduino ecosystem that there's a huge community and reference material,
+            but low-level enough that I can't hide behind abstractions. First goal: get an LED
+            blinking using only direct register writes. No libraries. Read the whole GPIO section
+            of the datasheet first. Took longer than expected.
+          </p>
+        </div>
+
+        <!-- ── END LOG ENTRIES ─────────────────────────────────── -->
+
+      </div>
+
+    </div>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <p>David Adegbola &mdash; VAMK, Finland</p>
+      <p><a href="https://github.com/david-adegbola" target="_blank" rel="noopener">GitHub</a></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

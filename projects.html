@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects — David Adegbola</title>
+  <meta name="description" content="Hardware builds, simulations, and register-level experiments by David Adegbola. Every project documented with code, learnings, and build notes." />
+  <meta property="og:title" content="Projects — David Adegbola" />
+  <meta property="og:description" content="Hardware builds, simulations, and register-level experiments. Every project documented with code, learnings, and build notes." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV — duplicate across pages -->
+  <nav>
+    <div class="container nav-inner">
+      <a href="index.html" class="nav-brand">
+        <span class="nav-name">David Adegbola</span>
+        <span class="nav-sub">Embedded Systems &amp; IoT — VAMK, Finland</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="projects.html" class="active">Projects</a></li>
+        <li><a href="articles.html">Articles</a></li>
+        <li><a href="career.html">Career</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+  <div class="nav-mobile" id="nav-mobile">
+    <a href="index.html">Home</a>
+    <a href="projects.html" class="active">Projects</a>
+    <a href="articles.html">Articles</a>
+    <a href="career.html">Career</a>
+    <a href="contact.html">Contact</a>
+  </div>
+  <!-- END NAV -->
+
+  <main>
+    <div class="container">
+
+      <div class="page-header">
+        <h1>Projects</h1>
+        <p>
+          Every project I build gets documented here — what it does, how long it took,
+          what I learned, and a link to the code.
+        </p>
+      </div>
+
+      <!-- ── PROJECT ENTRY TEMPLATE ─────────────────────────────
+           Duplicate this block to add a new project.
+           ─────────────────────────────────────────────────────── -->
+      <article class="project-entry">
+        <h2>ATmega328P Bare-Metal Blink</h2>
+        <p class="project-meta">Build time: 1 week &nbsp;|&nbsp; Hardware: ATmega328P, breadboard, LEDs &nbsp;|&nbsp; Status: Complete</p>
+        <p>
+          My first register-level embedded C project. Instead of using Arduino's
+          <code>digitalWrite()</code> abstraction, I configured the GPIO registers directly using
+          the ATmega328P datasheet. The goal was to understand what the Arduino library is
+          actually doing underneath.
+        </p>
+        <h3>What I learned</h3>
+        <ul>
+          <li>How to read a microcontroller datasheet and find the relevant register descriptions.</li>
+          <li>The difference between DDRx, PORTx, and PINx registers.</li>
+          <li>Why abstractions like Arduino exist and what you give up when you use them.</li>
+        </ul>
+        <div class="project-links">
+          <a href="#" target="_blank" rel="noopener">GitHub →</a>
+          <a href="#" target="_blank" rel="noopener">Wokwi simulation →</a>
+        </div>
+      </article>
+      <!-- ── END PROJECT ENTRY TEMPLATE ─────────────────────── -->
+
+      <hr />
+
+      <!-- Add more project entries above this line, following the template above -->
+
+    </div>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <p>David Adegbola &mdash; VAMK, Finland</p>
+      <p><a href="https://github.com/david-adegbola" target="_blank" rel="noopener">GitHub</a></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
